@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Exercícios Intermediários de HTML e CSS">
+    <title>Laboratório de Atividades Intermediárias</title>
+
+    <style>
+        /* Aula 12 e 13: Seletores e Estilização Geral */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f4f4; /* Aula 5: Cores */
+            padding: 20px;
+            color: #333;
+        }
+
+        section {
+            background: white;
+            margin-bottom: 30px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        h2 { color: #2c3e50; border-bottom: 2px solid #3498db; }
+
+        /* Aula 9 e 13: Tabelas */
+        table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #3498db; color: white; }
+
+        /* Aula 14: Box Model */
+        .btn-boxmodel {
+            padding: 15px; /* Espaço interno */
+            margin: 30px 0; /* Espaço externo */
+            border: 2px solid #27ae60;
+            background: #eafaf1;
+            display: inline-block;
+        }
+
+        /* Aula 16: Posicionamento */
+        .card-container {
+            position: relative;
+            width: 200px;
+            height: 100px;
+            background: #eee;
+            border: 1px solid #ccc;
+            padding: 10px;
+        }
+        .notificacao {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: red;
+            color: white;
+            border-radius: 50%;
+            padding: 5px 10px;
+            font-size: 12px;
+        }
+
+        /* Aula 17: Display Flex (Menu) */
+        .menu-horizontal {
+            display: flex;
+            list-style: none;
+            padding: 0;
+            gap: 20px;
+            background: #2c3e50;
+        }
+        .menu-horizontal a { color: white; text-decoration: none; padding: 10px; }
+
+        /* Aula 18 e 19: Efeitos e Transições */
+        .btn-interativo {
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            transition: background 0.5s, transform 0.3s; /* Suavidade */
+        }
+        .btn-interativo:hover {
+            background-color: #2980b9;
+            transform: scale(1.1) rotate(5deg); /* Aumenta e gira */
+        }
+
+        /* Aula 20: Design Avançado */
+        .pill-gradient {
+            background: linear-gradient(to right, #3498db, #8e44ad);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Painel de Atividades Intermediárias</h1>
+
+    <section>
+        <h2>Atividades 4 e 7: Hierarquia e Links Internos</h2>
+        <nav>
+            <a href="#contato">Ir para a Seção de Contato (Âncora)</a>
+        </nav>
+        <h3>Subtítulo do Artigo</h3>
+        <p>Este parágrafo demonstra a hierarquia visual básica.</p>
+    </section>
+
+    <section>
+        <h2>Atividade 8: Glossário (Lista de Definição)</h2>
+        <dl>
+            <dt><strong>HTML</strong></dt>
+            <dd>Linguagem de marcação para estruturar páginas web.</dd>
+            <dt><strong>CSS</strong></dt>
+            <dd>Linguagem de estilos para design e layout.</dd>
+        </dl>
+    </section>
+
+    <section>
+        <h2>Atividade 9: Mesclagem de Células (Colspan)</h2>
+        <table>
+            <tr>
+                <th colspan="2" style="text-align:center;">Horário Semanal</th>
+            </tr>
+            <tr>
+                <td>Segunda-feira</td>
+                <td>HTML Avançado</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Atividades 10 e 11: Formulários e RegEx</h2>
+        <form>
+            <label>Telefone (Formato RegEx):</label><br>
+            <input type="tel" pattern="\(\d{2}\) \d{5}-\d{4}" placeholder="(99) 99999-9999" required>
+            <br><br>
+            <label>Gênero:</label>
+            <input type="radio" name="gen" value="M"> M
+            <input type="radio" name="gen" value="F"> F
+            <br><br>
+            <button type="submit">Enviar Dados</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Atividade 14: Demonstração de Box Model</h2>
+        <div class="btn-boxmodel">
+            Botão com Padding e Margin
+        </div>
+    </section>
+
+    <section>
+        <h2>Atividade 16: Posicionamento Absoluto</h2>
+        <div class="card-container">
+            Card de Conteúdo
+            <div class="notificacao">3</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Atividade 17: Menu com Flexbox</h2>
+        <ul class="menu-horizontal">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Projetos</a></li>
+            <li><a href="#">Sobre</a></li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Atividades 18 e 19: Hover e Transform</h2>
+        <button class="btn-interativo">Passe o Mouse aqui!</button>
+    </section>
+
+    <section id="contato">
+        <h2>Atividade 20: Design Avançado (Gradiente e Pílula)</h2>
+        <div class="pill-gradient">
+            Estilo Gradiente Moderno
+        </div>
+    </section>
+
+</body>
+</html>

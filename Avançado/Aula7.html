@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Multi-step</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; padding: 1.5em; }
+
+    .steps {
+      display: flex;
+      gap: 1em;
+      margin-bottom: 1em;
+    }
+
+    .step-label {
+      cursor: pointer;
+      padding: 0.5em 1em;
+      border-radius: 4px;
+      background-color: #e5e7eb;
+    }
+
+    input[type="radio"] {
+      display: none;
+    }
+
+    .etapa {
+      display: none;
+      border: 1px solid #d1d5db;
+      padding: 1em;
+      border-radius: 4px;
+    }
+
+    #step1:checked ~ .etapa1,
+    #step2:checked ~ .etapa2,
+    #step3:checked ~ .etapa3 {
+      display: block;
+    }
+
+    #step1:checked + label,
+    #step2:checked + label,
+    #step3:checked + label {
+      background-color: #2563eb;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <h1>Cadastro - Multi-step</h1>
+
+  <div class="steps">
+    <input type="radio" id="step1" name="step" checked>
+    <label class="step-label" for="step1">1. Dados Pessoais</label>
+
+    <input type="radio" id="step2" name="step">
+    <label class="step-label" for="step2">2. Endereço</label>
+
+    <input type="radio" id="step3" name="step">
+    <label class="step-label" for="step3">3. Confirmação</label>
+  </div>
+
+  <form>
+    <div class="etapa etapa1">
+      <label>Nome:<br><input type="text" name="nome" required></label><br><br>
+      <label>Email:<br><input type="email" name="email" required></label>
+    </div>
+
+    <div class="etapa etapa2">
+      <label>Rua:<br><input type="text" name="rua"></label><br><br>
+      <label>Cidade:<br><input type="text" name="cidade"></label>
+    </div>
+
+    <div class="etapa etapa3">
+      <p>Revise seus dados e clique em enviar.</p>
+      <button type="submit">Enviar</button>
+    </div>
+  </form>
+</body>
+</html>

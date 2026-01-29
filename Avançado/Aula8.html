@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrossel CSS</title>
+  <style>
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body { font-family: Arial, sans-serif; }
+
+    .slider {
+      position: relative;
+      width: 100%;
+      max-width: 800px;
+      height: 300px;
+      margin: 2em auto;
+      overflow: hidden;
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      animation: fade 12s infinite;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2em;
+      color: #fff;
+    }
+
+    .slide:nth-child(1) {
+      background-color: #ef4444;
+      animation-delay: 0s;
+    }
+
+    .slide:nth-child(2) {
+      background-color: #3b82f6;
+      animation-delay: 4s;
+    }
+
+    .slide:nth-child(3) {
+      background-color: #10b981;
+      animation-delay: 8s;
+    }
+
+    @keyframes fade {
+      0%, 25%   { opacity: 1; }
+      33.33%,100% { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="slider">
+    <div class="slide">Curso de HTML e CSS</div>
+    <div class="slide">Programação em JavaScript</div>
+    <div class="slide">Desenvolvimento Full Stack</div>
+  </div>
+</body>
+</html>

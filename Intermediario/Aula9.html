@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Serviços com Hover</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f3f4f6;
+      padding: 2em;
+    }
+
+    .servicos {
+      display: flex;
+      gap: 1.5em;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .card-servico {
+      background-color: #fff;
+      width: 280px;
+      padding: 1.5em;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card-servico h2 {
+      margin-bottom: .5em;
+    }
+
+    .extra {
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      margin-top: 1em;
+      color: #555;
+    }
+
+    .card-servico:hover {
+      transform: translateY(-5px) scale(1.03);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+
+    .card-servico:hover .extra {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <h1>Serviços</h1>
+
+  <div class="servicos">
+    <div class="card-servico">
+      <h2>Desenvolvimento Web</h2>
+      <p>Criação de sites responsivos e modernos.</p>
+      <p class="extra">Tecnologias: HTML5, CSS3, JavaScript, React.</p>
+    </div>
+
+    <div class="card-servico">
+      <h2>Aplicativos Mobile</h2>
+      <p>Apps híbridos para Android e iOS.</p>
+      <p class="extra">Tecnologias: Flutter, React Native.</p>
+    </div>
+
+    <div class="card-servico">
+      <h2>Consultoria</h2>
+      <p>Orientação em arquitetura de software.</p>
+      <p class="extra">Foco em escalabilidade e boas práticas.</p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Tema Automático</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #111827;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --fg: #e5e7eb;
+      }
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--fg);
+      padding: 2em;
+    }
+  </style>
+</head>
+<body>
+  <h1>Detectando Tema do Sistema</h1>
+  <p>Esta página adapta automaticamente o tema conforme as preferências do sistema operacional.</p>
+</body>
+</html>

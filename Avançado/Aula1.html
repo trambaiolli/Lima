@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Layout Avançado com Grid</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: 200px 1fr 250px;
+      grid-template-rows: auto 1fr auto;
+      grid-template-areas:
+        "header header header"
+        "sidebar content aside"
+        "footer footer footer";
+      min-height: 100vh;
+    }
+
+    header   { grid-area: header; background:#1f2937; color:#fff; padding:1em 2em; }
+    nav ul   { list-style:none; display:flex; gap:1em; }
+    nav a    { color:#fff; text-decoration:none; }
+
+    .sidebar { grid-area: sidebar; background:#f3f4f6; padding:1em; }
+    .content { grid-area: content; padding:1.5em; }
+    .aside   { grid-area: aside; background:#f9fafb; padding:1em; border-left:1px solid #e5e7eb; }
+    footer   { grid-area: footer; background:#111827; color:#9ca3af; text-align:center; padding:1em; }
+
+    .article {
+      margin-bottom:1.5em;
+      padding-bottom:1em;
+      border-bottom:1px solid #e5e7eb;
+    }
+
+    @media (max-width: 900px) {
+      .grid-container {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto 1fr auto auto;
+        grid-template-areas:
+          "header"
+          "sidebar"
+          "content"
+          "aside"
+          "footer";
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="grid-container">
+    <header>
+      <h1>Portal Desenvolvimento de Sistemas</h1>
+      <nav>
+        <ul>
+          <li><a href="#">Início</a></li>
+          <li><a href="#">Cursos</a></li>
+          <li><a href="#">Artigos</a></li>
+          <li><a href="#">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <aside class="sidebar">
+      <h2>Menu Lateral</h2>
+      <ul>
+        <li><a href="#">Módulo I</a></li>
+        <li><a href="#">Módulo II</a></li>
+        <li><a href="#">Módulo III</a></li>
+      </ul>
+    </aside>
+
+    <main class="content">
+      <article class="article">
+        <h2>Boas práticas em HTML semântico</h2>
+        <p>Uso correto de tags melhora acessibilidade, SEO e manutenibilidade do código.</p>
+      </article>
+      <article class="article">
+        <h2>CSS Grid vs Flexbox</h2>
+        <p>Grid é ideal para layouts em duas dimensões; Flexbox, para uma dimensão.</p>
+      </article>
+    </main>
+
+    <aside class="aside">
+      <h2>Próximos Eventos</h2>
+      <p>Semana de Desenvolvimento Web – Inscrições abertas.</p>
+    </aside>
+
+    <footer>
+      &copy; 2026 Curso Técnico em Desenvolvimento de Sistemas
+    </footer>
+  </div>
+</body>
+</html>

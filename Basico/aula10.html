@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Desenvolvedor</title>
+    <link rel="stylesheet" href="styles10.css">
+</head>
+<body>
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="logo">Meu Portfólio</div>
+        <ul class="nav-menu">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+    
+    <!-- Hero Section -->
+    <header id="inicio" class="hero">
+        <h1>Olá! Sou um Desenvolvedor Web</h1>
+        <p>Criando experiências web incríveis</p>
+        <button class="btn">Conheça Meu Trabalho</button>
+    </header>
+    
+    <!-- Projetos -->
+    <section id="projetos" class="projetos">
+        <h2>Meus Projetos</h2>
+        
+        <div class="projetos-container">
+            <div class="projeto-card">
+                <img src="projeto1.jpg" alt="Projeto 1">
+                <h3>Website Corporativo</h3>
+                <p>Site profissional com navegação responsiva.</p>
+                <a href="#" class="link">Ver Projeto</a>
+            </div>
+            
+            <div class="projeto-card">
+                <img src="projeto2.jpg" alt="Projeto 2">
+                <h3>E-commerce</h3>
+                <p>Loja virtual com carrinho de compras.</p>
+                <a href="#" class="link">Ver Projeto</a>
+            </div>
+            
+            <div class="projeto-card">
+                <img src="projeto3.jpg" alt="Projeto 3">
+                <h3>Blog</h3>
+                <p>Plataforma de publicação de artigos.</p>
+                <a href="#" class="link">Ver Projeto</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contato -->
+    <section id="contato" class="contato">
+        <h2>Entre em Contato</h2>
+        
+        <form class="formulario-contato" method="POST" action="processar.php">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+            
+            <button type="submit" class="btn">Enviar</button>
+        </form>
+    </section>
+    
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2024 - Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Galeria com Filtro CSS</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; padding: 1.5em; }
+
+    .filtros {
+      margin-bottom: 1em;
+      display: flex;
+      gap: 1em;
+    }
+
+    .galeria {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1em;
+    }
+
+    .card {
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      width: 250px;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    /* Padrão: todos visíveis */
+    .card { display: block; }
+
+    /* Esconder por categoria com checkbox hack */
+    #f-frontend:not(:checked) ~ .galeria .card[data-cat="frontend"] { display: none; }
+    #f-backend:not(:checked)  ~ .galeria .card[data-cat="backend"]  { display: none; }
+    #f-fullstack:not(:checked) ~ .galeria .card[data-cat="fullstack"] { display: none; }
+  </style>
+</head>
+<body>
+  <h1>Projetos</h1>
+
+  <div class="filtros">
+    <label>
+      <input type="checkbox" id="f-frontend" checked>
+      Frontend
+    </label>
+    <label>
+      <input type="checkbox" id="f-backend" checked>
+      Backend
+    </label>
+    <label>
+      <input type="checkbox" id="f-fullstack" checked>
+      Fullstack
+    </label>
+  </div>
+
+  <!-- Importante: checkboxes e galeria estão no mesmo nível para o seletor ~ funcionar -->
+  <div class="galeria">
+    <div class="card" data-cat="frontend">
+      <h2>Landing Page</h2>
+      <p>Projeto focado em HTML, CSS e acessibilidade.</p>
+    </div>
+    <div class="card" data-cat="backend">
+      <h2>API REST</h2>
+      <p>Serviço em Node.js integrando banco de dados.</p>
+    </div>
+    <div class="card" data-cat="fullstack">
+      <h2>Sistema de Blog</h2>
+      <p>Aplicação completa com painel administrativo.</p>
+    </div>
+    <div class="card" data-cat="frontend">
+      <h2>Painel Administrativo</h2>
+      <p>Interface rica usando CSS Grid e Flexbox.</p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Matrícula On-line</title>
+</head>
+<body>
+  <h1>Formulário de Matrícula</h1>
+
+  <form action="matricular.php" method="POST" novalidate>
+    <div>
+      <label for="cpf">CPF (000.000.000-00):</label>
+      <input
+        type="text"
+        id="cpf"
+        name="cpf"
+        required
+        pattern="^\d{3}\.\d{3}\.\d{3}-\d{2}$"
+        title="Informe no formato 000.000.000-00"
+      >
+    </div>
+
+    <div>
+      <label for="cep">CEP (00000-000):</label>
+      <input
+        type="text"
+        id="cep"
+        name="cep"
+        required
+        pattern="^\d{5}-\d{3}$"
+        title="Informe no formato 00000-000"
+      >
+    </div>
+
+    <div>
+      <label for="senha">Senha (mín. 8 caracteres, com maiúscula, minúscula e número):</label>
+      <input
+        type="password"
+        id="senha"
+        name="senha"
+        required
+        pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$"
+        title="Mínimo 8 caracteres, contendo ao menos 1 maiúscula, 1 minúscula e 1 número"
+      >
+    </div>
+
+    <div>
+      <label for="confirmacao">Confirme a senha:</label>
+      <input type="password" id="confirmacao" name="confirmacao" required>
+      <!-- A conferência exata de igualdade é feita normalmente via JavaScript;
+           aqui o foco é o padrão na senha principal. -->
+    </div>
+
+    <button type="submit">Enviar Matrícula</button>
+  </form>
+</body>
+</html>

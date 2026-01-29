@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Hero Responsivo</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; }
+
+    .hero {
+      position: relative;
+      height: 70vh;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .hero img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      top: 0; left: 0;
+      z-index: -2;
+    }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.8));
+      z-index: -1;
+    }
+
+    .hero-content {
+      padding: 1em;
+      max-width: 600px;
+    }
+
+    .hero h1 {
+      font-size: 2.5em;
+      margin-bottom: 0.5em;
+    }
+
+    .hero p {
+      font-size: 1.1em;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        height: 60vh;
+      }
+      .hero h1 {
+        font-size: 1.8em;
+      }
+      .hero p {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <picture>
+      <source srcset="lab-small.jpg" media="(max-width: 768px)">
+      <img src="lab-large.jpg" alt="Laboratório de informática com alunos">
+    </picture>
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+      <h1>Curso Técnico em Desenvolvimento de Sistemas</h1>
+      <p>Aprenda a criar aplicações web modernas, responsivas e profissionais.</p>
+    </div>
+  </section>
+</body>
+</html>

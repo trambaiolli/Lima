@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Rolagem Suave</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: #1f2933;
+      padding: 1em;
+      z-index: 100;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2em;
+      margin: 0;
+      justify-content: center;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 5em 2em 2em;
+    }
+
+    #inicio { background-color: #e0f2fe; }
+    #cursos { background-color: #fef3c7; }
+    #contato { background-color: #dcfce7; }
+
+    h1, h2 {
+      margin-top: 1.5em;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#cursos">Cursos</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <section id="inicio">
+    <h1>Bem-vindo ao Portal de Cursos</h1>
+    <p>Role para baixo para conhecer nossos cursos e formas de contato.</p>
+  </section>
+
+  <section id="cursos">
+    <h2>Nossos Cursos</h2>
+    <p>Lista de cursos de tecnologia, negócios e mais.</p>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Envie uma mensagem para saber mais.</p>
+  </section>
+</body>
+</html>
